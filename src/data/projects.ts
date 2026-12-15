@@ -48,10 +48,10 @@ const projectList: Project[] = [
     highlights: [
       "Offline-first data layer",
       "Survives app kill & reboot",
-      "Riverpod + Clean Architecture",
+      "Provider + Clean Architecture",
     ],
     contributions: [
-      "Designed feature architecture with Riverpod + Clean Architecture.",
+      "Designed feature architecture with Provider + Clean Architecture.",
       "Implemented local persistence and sync-safe data flows.",
       "Built notification and reminder reliability across app states.",
     ],
@@ -60,7 +60,7 @@ const projectList: Project[] = [
     duration: "2024 - Present",
     technologies: [
       "Flutter",
-      "Riverpod",
+      "Provider",
       "Clean Architecture",
       "SQLite",
       "Notifications",

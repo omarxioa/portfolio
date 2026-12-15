@@ -22,7 +22,7 @@ If a screen ever awaits an HTTP call before showing data, it isn't offline-first
 
 With Clean Architecture boundaries, the flow looks like this:
 
-- **UI** watches a Riverpod provider.
+- **UI** watches a provider (Riverpod in Salati, the Provider package in myMed).
 - **The provider** exposes a stream from a repository.
 - **The repository** returns a stream straight from the local database.
 - **The sync service** pulls from and pushes to the API in the background and writes results into the local database.
