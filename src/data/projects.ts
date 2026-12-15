@@ -41,10 +41,12 @@ const projectList: Project[] = [
     tagline: "Medication reminders that survive the real world.",
     description:
       "A medication management app designed to help patients stay on track with their treatment through reminders, progress tracking and caregiver support.",
-    problem: "Patients forget medications.",
-    solution: "Offline reminders + adherence tracking + support circle.",
+    problem:
+      "People managing daily medication miss doses when a reminder fails or goes unseen, and their family often finds out too late to help.",
+    solution:
+      "Reminders scheduled on the device, a follow-up when a dose isn't confirmed, adherence tracking, and a family circle that is alerted to missed doses.",
     impact:
-      "Engineered for the failure cases that break medication reminders: every screen reads from local storage and works with no network, and scheduled doses still fire after the app is killed, after Doze, and after a reboot.",
+      "Engineered for the failure cases that break medication reminders: medications, doses and progress are stored on the device and work with no network, and scheduled doses still fire after the app is killed, after Doze, and after a reboot.",
     highlights: [
       "Offline-first data layer",
       "Survives app kill & reboot",
@@ -52,7 +54,7 @@ const projectList: Project[] = [
     ],
     contributions: [
       "Designed feature architecture with Provider + Clean Architecture.",
-      "Implemented local persistence and sync-safe data flows.",
+      "Built on-device storage, an offline drug catalog in SQLite, and family sharing on Firebase.",
       "Built notification and reminder reliability across app states.",
     ],
     role: "Solo Designer & Developer",
@@ -62,9 +64,10 @@ const projectList: Project[] = [
       "Flutter",
       "Provider",
       "Clean Architecture",
-      "SQLite",
+      "Firebase",
+      "Cloud Functions",
       "Notifications",
-      "Offline Sync",
+      "SQLite",
     ],
     storeStatus: "beta",
     screens: [

@@ -26,7 +26,7 @@ npm run build   # static export to ./out
 | What | File |
 | --- | --- |
 | Name, links, hero copy, about, skills, experience | `src/data/site.ts` |
-| Projects / case studies (myMed, Salati) | `src/data/projects.ts` |
+| Projects / case studies (myMed, Muslim Assistant) | `src/data/projects.ts` |
 | Project screenshots | `public/images/` |
 | Resume PDF | `public/cv/Omar-cv.pdf` |
 | Blog posts | `content/blog/*.md` |

@@ -8,7 +8,7 @@ draft: true
 
 A reminder app has one job. If the reminder doesn't fire, nothing else in the app matters — not the design, not the animations, not the architecture.
 
-While building **myMed** (medication reminders) and **Salati** (prayer times), I learned that "schedule a notification" is the easy 10%. The hard 90% is everything the operating system does to stop your app from running when the user isn't looking at it.
+While building **myMed** (medication reminders) and **Muslim Assistant** (prayer times), I learned that "schedule a notification" is the easy 10%. The hard 90% is everything the operating system does to stop your app from running when the user isn't looking at it.
 
 This post is the checklist I wish I had at the start.
 
@@ -26,7 +26,7 @@ Each of these needs its own answer.
 
 ## Rule 1: schedule from local data, never from the network
 
-The schedule must be computable entirely on the device. In myMed, doses live in a local database; in Salati, prayer times are calculated locally from coordinates and a calculation method. The network is only ever used to *sync*, never to *decide*.
+The schedule must be computable entirely on the device. In myMed, doses are stored on the device; in Muslim Assistant, prayer times are calculated locally from coordinates and a calculation method. The network is only ever used to *sync*, never to *decide*.
 
 If computing tomorrow's reminders requires an API call, you have already lost on a plane, in a basement, or on a cheap data plan.
 

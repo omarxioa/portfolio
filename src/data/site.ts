@@ -42,6 +42,12 @@ export const site = {
     "CI/CD",
     "SQLite",
     "Hive",
+    "Swift",
+    "SwiftUI",
+    "Kotlin",
+    "Home Screen Widgets",
+    "Cloud Functions",
+    "Automated Testing",
     "Leadership",
   ],
   notes: [

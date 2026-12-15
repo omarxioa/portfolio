@@ -94,8 +94,8 @@ export function Contact() {
           title="Let's build something reliable."
         />
         <p className="mx-auto mt-4 max-w-xl text-muted">
-          Have a product in mind, or a Flutter codebase that needs a steady
-          hand? I reply fastest on WhatsApp.
+          Hiring for a mobile role, or have a product in mind? I&apos;m open to
+          full-time roles, including relocation. I reply fastest on WhatsApp.
         </p>
         <div className="mx-auto mt-8 grid max-w-sm gap-3 sm:flex sm:max-w-none sm:flex-wrap sm:justify-center sm:gap-4">
           <PrimaryLink href={whatsAppUrl()} external className="w-full sm:w-auto">

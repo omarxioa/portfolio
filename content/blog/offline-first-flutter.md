@@ -8,7 +8,7 @@ draft: true
 
 Most apps are "online apps with a cache." Offline-first flips that: the **local database is the source of truth**, and the network is just a way to keep it up to date.
 
-Both myMed and Salati are built this way. Here is the shape of it.
+Both myMed and Muslim Assistant are built this way. Here is the shape of it.
 
 ## The one rule
 
@@ -22,7 +22,7 @@ If a screen ever awaits an HTTP call before showing data, it isn't offline-first
 
 With Clean Architecture boundaries, the flow looks like this:
 
-- **UI** watches a provider (Riverpod in Salati, the Provider package in myMed).
+- **UI** watches a provider (Riverpod in Muslim Assistant, the Provider package in myMed).
 - **The provider** exposes a stream from a repository.
 - **The repository** returns a stream straight from the local database.
 - **The sync service** pulls from and pushes to the API in the background and writes results into the local database.
