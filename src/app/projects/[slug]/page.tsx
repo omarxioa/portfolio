@@ -86,7 +86,7 @@ export default async function ProjectPage({
           {project.description}
         </p>
         <p className="mt-6 font-display text-sm text-muted">
-          Role: {project.role} • Scope: {project.scope} • Duration:{" "}
+          Personal project • Role: {project.role} • Scope: {project.scope} • Duration:{" "}
           {project.duration}
         </p>
 

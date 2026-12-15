@@ -84,7 +84,7 @@ export const experiences: Experience[] = [
     duration: "Apr 2021 - Present",
     achievements: [
       "Lead a team of mobile engineers building client and in-house apps for iOS and Android with Flutter.",
-      "Own mobile delivery end to end, from architecture and estimation through App Store and Google Play release and post-launch monitoring.",
+      "Own mobile delivery end to end, from architecture and estimation through App Store and Google Play release and post-launch monitoring, including client apps released under the clients' own store accounts.",
       "Set the Flutter standards the team builds against: Riverpod for state, Clean Architecture boundaries between layers, and review on every pull request.",
       "Integrate REST APIs, Firebase, local databases, push notifications, Google Maps, and background services.",
       "Grow developers through code review, pairing, and hands-on onboarding to the codebase and its conventions.",

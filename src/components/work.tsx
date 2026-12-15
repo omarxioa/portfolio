@@ -7,9 +7,9 @@ export function SelectedWork() {
     <section className="mx-auto max-w-6xl px-5 py-14 sm:py-20">
       <SectionHeading
         id="work"
-        eyebrow="Selected Work"
-        title="Featured Personal Projects"
-        subtitle="A curated selection of products I've designed and developed."
+        eyebrow="Personal Projects"
+        title="Side projects, built solo"
+        subtitle="Two small apps I designed and built from scratch on my own. They're separate from my client work at SOAcode, which I can't share here."
       />
       <div className="mt-12 space-y-8">
         {projects.map((project) => (

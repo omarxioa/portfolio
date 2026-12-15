@@ -55,7 +55,7 @@ const projectList: Project[] = [
       "Implemented local persistence and sync-safe data flows.",
       "Built notification and reminder reliability across app states.",
     ],
-    role: "Creator & Lead Flutter Developer",
+    role: "Solo Designer & Developer",
     scope: "Product, Architecture, Delivery",
     duration: "2024 - Present",
     technologies: [
@@ -128,7 +128,7 @@ const projectList: Project[] = [
       "Integrated Quran, Qibla, and tasbih into one cohesive flow.",
       "Shaped interaction model for calm and focused daily usage.",
     ],
-    role: "Creator & Lead Flutter Developer",
+    role: "Solo Designer & Developer",
     scope: "Product, Architecture, Delivery",
     duration: "2024 - Present",
     technologies: [
