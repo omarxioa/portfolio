@@ -66,7 +66,6 @@ const projectList: Project[] = [
       "Notifications",
       "Offline Sync",
     ],
-    repoUrl: "https://github.com/omarxioa/myMed",
     storeStatus: "beta",
     screens: [
       {
@@ -139,7 +138,6 @@ const projectList: Project[] = [
       "Localization",
       "Audio",
     ],
-    repoUrl: "https://github.com/omarxioa/taweem_salati",
     storeUrl: "https://apps.apple.com/app/id6828168679",
     rtl: true,
     storeStatus: "live",
